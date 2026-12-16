@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this research companion, cite the underlying article and separately describe this independent implementation."
+title: "Bangladesh Heat Index: Historical Analysis and Climate Projections (independent research companion)"
+type: software
+authors:
+  - name: "Independent research companion contributors"
+preferred-citation:
+  type: article
+  title: "Appraising the historical and projected spatiotemporal changes in the heat index in Bangladesh"
+  authors:
+    - family-names: Rahman
+      given-names: Mahzabin Binte
+    - family-names: Salam
+      given-names: Roquia
+    - family-names: Islam
+      given-names: Abu Reza Md. Towfiqul
+    - family-names: Tasnuva
+      given-names: Anjum
+    - family-names: Haque
+      given-names: Ubydul
+    - family-names: Shahid
+      given-names: Shamsuddin
+    - family-names: Hu
+      given-names: Zhenghua
+    - family-names: Mallick
+      given-names: Javed
+  journal: "Theoretical and Applied Climatology"
+  year: 2021
+  volume: 146
+  start: 125
+  end: 138
+  doi: 10.1007/s00704-021-03705-x

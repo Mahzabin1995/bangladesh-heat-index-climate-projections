@@ -1,0 +1,11 @@
+[
+  {
+    "station_id": "REPLACE_WITH_VERIFIED_ID",
+    "scenario": "historical",
+    "predictor": "p_temp",
+    "file": "REPLACE_WITH_LOCAL_ONE_COLUMN_FILE.txt",
+    "start_year": 1985,
+    "end_year": 2015,
+    "calendar": "gregorian"
+  }
+]

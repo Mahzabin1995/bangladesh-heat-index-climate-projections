@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+wheelhouse/
+data/*.csv
+data/*.nc
+data/*.zip
+data/*.geojson
+data/*.txt
+!data/*_template.csv
+runs/
+.env
+.env.*
+*.pem
+*.key
+.coverage
+*.pdf

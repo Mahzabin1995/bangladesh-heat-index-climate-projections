@@ -1,0 +1,24 @@
+{
+  "paper": {
+    "doi": "10.1007/s00704-021-03705-x",
+    "historical_years": [1985, 2015],
+    "future_years": [2041, 2070],
+    "reported_stations": 20,
+    "candidate_predictors_reported": 26,
+    "scenarios": ["rcp26", "rcp45", "rcp85"],
+    "calibration_fraction_reported": 0.7
+  },
+  "companion_defaults": {
+    "split": "chronological_available_rows",
+    "max_features": 5,
+    "feature_selection": "calibration_only_absolute_pearson",
+    "estimator": "OLS",
+    "min_paired_coverage": 0.95,
+    "heat_index": "paper",
+    "synthetic_seed": 42,
+    "future_calendar": "must_verify_source_metadata",
+    "idw_grid_degrees": 0.1,
+    "idw_support_km": 100
+  },
+  "note": "Documentation only: use explicit CLI flags. This is not the authors' original SDSM configuration."
+}
